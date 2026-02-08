@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>About Us | Casinous</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">
+
+        <!-- <img src="./images/logoo.jpg" alt="logoimage"> -->
+         <h1>Casin<span>ous</span></h1>
+    </div>
+            <!-- Hamburger Icon -->
+<div class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+    <ul class="links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="games.html">GAMES</a></li>
+               <!-- Pages Dropdown -->
+    <li class="dropdown">
+      <a href="#">PAGES &#9662;</a> <!-- Arrow down -->
+      <ul class="dropdown-menu">
+        <li><a href="terms.html">Terms & Conditions</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="howtoplay.html">How To Play</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+
+    
+</nav>
+
+<!-- HERO SECTION (same as contact) -->
+<section class="about-hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>About Casinous</h1>
+        <p>Your trusted destination for premium online casino gaming</p>
+    </div>
+</section>
+
+<!-- ABOUT CONTENT -->
+<section class="about-section">
+    <div class="about-container">
+
+        <div class="about-text">
+            <h2>Who We Are</h2>
+            <p>
+                Casinous is a modern online casino platform designed to deliver
+                thrilling gameplay, secure transactions, and a luxury gaming
+                experience. Our platform brings classic casino games together
+                with advanced technology.
+            </p>
+
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to provide fair, transparent, and responsible
+                gaming while delivering excitement and rewards to players
+                worldwide.
+            </p>
+        </div>
+
+        <div class="about-features">
+            <div class="feature-box">
+                <h3>🎰 Premium Games</h3>
+                <p>Enjoy Roulette, Number Buy, Lucky Spins, and more.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>🔒 Secure Platform</h3>
+                <p>Advanced encryption ensures your data and funds are safe.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>⚡ Fast Payments</h3>
+                <p>Quick deposits & withdrawals with trusted payment methods.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>📞 24/7 Support</h3>
+                <p>Our support team is always ready to assist you.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+  <footer class="casino-footer">
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-box">
+            <h2 class="footer-logo">Casin<span>ous</span> </h2>
+            <p class="footer-text">
+                Casinuos is a premium online casino platform offering 
+                exciting games, secure gameplay, and thrilling rewards.
+            </p>
+        </div>
+
+        <!-- Games -->
+        <div class="footer-box">
+            <h3>Casino Games</h3>
+            <ul>
+                <li>Roulette</li>
+                <li>Number Buy</li>
+                <li>Zero To Ninty</li>
+                <li>Lucky Spin</li>
+            </ul>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>About Us</li>
+                <li>How To Play</li>
+                <li>Terms & Conditions</li>
+                <li>Privacy Policy</li>
+            </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-box">
+            <h3>Support</h3>
+            <ul>
+                <li>Help Center</li>
+                <li>Contact Us</li>
+                <li>Responsible Gaming</li>
+                <li>FAQs</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Casinuos. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.getElementById("hamburger");
+    const links = document.querySelector(".links");
+    const dropdownLink = document.querySelector(".dropdown > a");
+    const dropdownMenu = document.querySelector(".dropdown-menu");
+
+    hamburger.addEventListener("click", () => {
+      links.classList.toggle("active");
+    });
+
+    dropdownLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      dropdownMenu.classList.toggle("show");
+    });
+  });
+</script>
+
+</body>
+</html>

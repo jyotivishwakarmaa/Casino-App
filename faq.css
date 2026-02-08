@@ -1,0 +1,293 @@
+/* ===== BASIC ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background:#3a0832;
+    color:#fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 70px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* 🔥 hover effect */
+.navbar:hover {
+  background-color: rgba(0,0,0,0.5);  /* color change */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.navbar {
+  position: relative;
+}
+.links li {
+  position: relative; /* important for dropdown positioning */
+}
+
+/* Dropdown menu hidden by default */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* just below the Pages link */
+  left: 0;
+  background: #30052c; /* navbar color */
+  min-width: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+/* Dropdown links */
+.dropdown-menu li a {
+  display: block;
+  padding: 12px 20px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Hover effect for links */
+.dropdown-menu li a:hover {
+  /* background: rgb(209, 158, 64); */
+  color: #fff;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.logo h1 {
+  color: whitesmoke;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.logo h1 span{
+    color: orange;
+}
+
+.links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+}
+
+.links li a:hover {
+  color: orange;
+}
+/* ===== HERO SAME ===== */
+.about-hero{
+    height:80vh;
+    background:url("images/23672.jpg") center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.about-hero .overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(18,1,15,.75);
+}
+.hero-content{
+    position:relative;
+    text-align:center;
+}
+.hero-content h1{
+    font-size:48px;
+    color:orange;
+     font-family: "Josefin Sans", sans-serif;
+    text-shadow:0 0 20px rgba(255,200,50,.8);
+}
+.hero-content p{
+    margin-top:10px;
+    color:#ddd;
+}
+
+/* ===== FAQ SECTION (INDEX STYLE) ===== */
+.faq-main{
+  padding:100px 60px;
+  background:linear-gradient(180deg,#2c0627,#160014);
+  color:#fff;
+}
+
+.faq-heading{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 60px;
+}
+
+.faq-heading h2{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.faq-heading p{
+  color:#ccc;
+  font-size:16px;
+}
+
+.faq-grid{
+  max-width:1000px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+/* Item */
+.faq-item{
+  border:1px solid rgba(255,165,0,0.35);
+  border-radius:4px;
+  background:rgba(0,0,0,0.25);
+  overflow:hidden;
+}
+
+/* Hide checkbox */
+.faq-item input{
+  display:none;
+}
+
+/* Question */
+.faq-question{
+  padding:22px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.faq-question span{
+  transition:0.3s;
+}
+
+/* Answer */
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  background:rgba(0,0,0,0.3);
+  transition:0.4s ease;
+}
+
+.faq-answer p{
+  padding:18px 25px;
+  font-size:14px;
+  color:#ddd;
+  line-height:1.6;
+}
+
+/* Active state */
+.faq-item input:checked ~ .faq-answer{
+  max-height:200px;
+}
+
+.faq-item input:checked ~ .faq-question span{
+  transform:rotate(180deg);
+  color:orange;
+}
+
+.faq-question:hover{
+  box-shadow:0 0 15px rgba(255,165,0,0.4);
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .faq-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* ==============================Footer========================================== */
+
+
+.casino-footer {
+    background: linear-gradient(180deg, #2c0627, #12010f);
+    padding: 60px 40px 20px;
+    color: #fff;
+    margin-top: 80px;
+    border-top: 2px solid rgba(255, 204, 51, 0.3);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+/* Logo */
+.footer-logo {
+    font-size: 32px;
+    color: whitesmoke;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(255, 204, 51, 0.6);
+     font-family: "Josefin Sans", sans-serif;
+}
+.footer-logo span{
+    color: orange;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* Headings */
+.footer-box h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ffcc33;
+}
+
+/* Links */
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-box ul li:hover {
+    color: #ffcc33;
+    padding-left: 5px;
+}
+
+/* Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #aaa;
+}
